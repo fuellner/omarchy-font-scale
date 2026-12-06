@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fred.font-scale",
+  "name": "Font & Scale",
+  "version": "1.0.0",
+  "author": "fred",
+  "description": "System font picker and independent text size & scale controls for Omarchy shell, terminals, and GTK apps",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Font & Scale",
+    "description": "System font picker and independent text size & scale controls for Omarchy shell, terminals, and GTK apps",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

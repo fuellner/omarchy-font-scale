@@ -1,0 +1,13 @@
+{
+  "title": "Font & Scale",
+  "tooltip": "Font & Scale (%1 · Shell %2px · Term %3pt · Apps %4%)",
+  "tooltipNoFont": "Font & Scale (Shell %1px · Term %2pt · Apps %3%)",
+  "font": "Font",
+  "fontEmpty": "No monospace fonts found",
+  "shell": "Omarchy shell",
+  "terminal": "Terminal",
+  "gtk": "Apps (GTK)",
+  "resetItem": "Reset to %1",
+  "resetSizes": "Reset sizes",
+  "hint.rightClick": "Right-click any slider to reset"
+}

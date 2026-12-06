@@ -1,0 +1,13 @@
+{
+  "title": "Schrift & Größe",
+  "tooltip": "Schrift & Größe (%1 · Shell %2px · Term %3pt · Apps %4%)",
+  "tooltipNoFont": "Schrift & Größe (Shell %1px · Term %2pt · Apps %3%)",
+  "font": "Schriftart",
+  "fontEmpty": "Keine Monospace-Schriftarten gefunden",
+  "shell": "Omarchy-Shell",
+  "terminal": "Terminal",
+  "gtk": "Apps (GTK)",
+  "resetItem": "Auf %1 zurücksetzen",
+  "resetSizes": "Größen zurücksetzen",
+  "hint.rightClick": "Rechtsklick auf Regler setzt zurück"
+}
